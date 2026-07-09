@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "self-improving-agent",
+  "ownerHandle": "pskoett",
+  "installedVersion": "4.0.1",
+  "installedAt": 1783384546947,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "96454ba4d4e51d67c1656ee7098ca27e8d3b2edd6de2ce0cccbc903e4fc8550d",
+    "integrity": "sha256-lkVLpNTlHWfBZW7nCYyifo07Lt1t4s4MzLyQPk/IVQ0="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "d27e7def38c5f31a17ad06846b92c76f58da4de21d6cfb25e0dfa75b8594bac9"
+  }
+}

@@ -1,0 +1,40 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+vendor/
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build
+dist/
+build/
+*.deb
+
+# SSH keys
+.ssh/*.pub
+.ssh/id_*
+!/.ssh/id_*.pub
+
+# Temp
+temp_key.pub
+openclaw-workspace-state.json
+
+# IDE/Editor
+.vscode/
+.idea/

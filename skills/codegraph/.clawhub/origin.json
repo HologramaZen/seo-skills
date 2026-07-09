@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "codegraph",
+  "ownerHandle": "sg345662365-oss",
+  "installedVersion": "1.0.0",
+  "installedAt": 1783384491980,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "7e0314434cdb352ded4f2ca69673dea50945ea50f7bb544a5be05050ccdc512e",
+    "integrity": "sha256-fgMUQ0zbNS3tTyymlnPepQlF6lD3u1RKW+BQUMzcUS4="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "1784e56eb3e4b88893365d6889acd1e58fe497cb9484c0260809365e73f7e758"
+  }
+}
